@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Actualités — Bela Lekkol Montessori | Conakry</title>
-  <meta name="description" content="Actualités de Bela Lekkol Montessori : examens, événements scolaires, vie de l'école à Kipé, Conakry. Informations pour les familles.">
+  <meta name="description" content="Actualités juillet 2026 — Bela Lekkol Montessori : 85,5% au CEE, 85,35% au Brevet, cours de vacances, inscriptions en cours. Conakry.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://blmlecolefrancaise.com/actualites.html">
   <meta property="og:title" content="Actualités — Bela Lekkol Montessori Conakry">
-  <meta property="og:description" content="Évaluations P5, kermesse, remise des bulletins, travaux de rénovation — juin 2026 à Bela Lekkol Montessori, Kipé, Conakry.">
+  <meta property="og:description" content="Juillet 2026 : 85,5% au CEE · 85,35% au Brevet · Cours de vacances · Inscriptions 2026-2027 en cours — Bela Lekkol Montessori, Kipé, Conakry.">
   <meta property="og:image" content="https://blmlecolefrancaise.com/logo_officiel.jpg">
   <meta property="og:type" content="website">
   <style>
@@ -104,7 +104,7 @@
     header.scrolled .logo-text span   { color: var(--text-light); }
 
     /* Nav avec pill indicator */
-    nav { display: flex; align-items: center; gap: 2px; flex-wrap: nowrap; position: relative; padding: 3px; }
+    nav { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; position: relative; padding: 3px; }
     nav a {
       padding: .42rem .7rem;
       border-radius: 9999px;
@@ -386,39 +386,23 @@
       .main-wrap { grid-template-columns: 1fr; }
       .nav-pill { display: none !important; }
       nav {
-        display: none !important;
-        flex-direction: row !important; flex-wrap: wrap !important; align-items: flex-start !important;
-        position: fixed !important;
-        top: 64px !important; left: 0 !important; right: 0 !important;
+        display: none !important; flex-direction: row !important; flex-wrap: wrap !important;
+        position: absolute !important; top: 64px !important; left: 0 !important; right: 0 !important;
         background: linear-gradient(160deg,#061535,#0B2060) !important;
-        padding: .5rem .6rem !important;
-        z-index: 9999 !important;
-        gap: 3px !important;
-        max-height: calc(100vh - 64px) !important;
-        overflow-y: auto !important;
+        padding: .5rem .6rem !important; z-index: 99 !important; gap: 3px !important;
+        align-items: unset !important;
       }
       nav.open { display: flex !important; }
       nav a {
-        color: rgba(255,255,255,0.85) !important;
-        text-shadow: none !important;
-        white-space: normal !important;
-        padding: .5rem .4rem !important;
-        border-radius: 8px !important;
-        font-size: .82rem !important;
-        font-weight: 500 !important;
-        background: rgba(255,255,255,0.07) !important;
-        border: 1px solid rgba(255,255,255,0.10) !important;
-        width: calc(50% - 2px) !important;
-        text-align: center !important;
-        box-sizing: border-box !important;
-        position: static !important;
-        text-decoration: none !important;
-        display: block !important;
+        color: rgba(255,255,255,0.82) !important; text-shadow: none !important;
+        padding: .45rem .6rem !important; border-radius: 8px !important; font-size: .80rem !important;
+        background: rgba(255,255,255,0.05) !important; border: 1px solid rgba(255,255,255,0.08) !important;
+        width: calc(50% - 3px) !important; text-align: center !important;
+        box-sizing: border-box !important; white-space: normal !important;
       }
       nav a:hover, nav a.active {
-        color: #C8A951 !important;
-        background: rgba(200,169,81,0.12) !important;
-        border-color: rgba(200,169,81,0.30) !important;
+        color: #C8A951 !important; background: rgba(200,169,81,0.10) !important;
+        border-color: rgba(200,169,81,0.25) !important; text-shadow: none !important;
       }
       nav .btn-inscrire { width: 100% !important; margin: 3px 0 0 !important; text-align: center !important; }
       .hamburger { display: block !important; }
@@ -432,10 +416,15 @@
 <header>
   <div class="nav-inner">
     <a href="index.html" class="logo-block">
-      <img src="/logo_officiel.jpg" alt="Bela Lekkol Montessori" style="height:48px;width:auto;border-radius:8px;object-fit:contain;flex-shrink:0;">
+      <div class="logo-circle">BL</div>
+      <div class="logo-text">
+        <strong>Bela Lekkol Montessori</strong>
+        <span>Kipé, Conakry — Guinée</span>
+      </div>
     </a>
     <button class="hamburger" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menu">☰</button>
     <nav>
+      <a href="index.html">Accueil</a>
       <a href="about.html">À Propos</a>
       <a href="programs.html">Programmes</a>
       <a href="cfp.html">CFP</a>
@@ -443,7 +432,6 @@
       <a href="life.html">Vie scolaire</a>
       <a href="actualites.html" class="active">Actualités</a>
       <a href="contact.html">Contact</a>
-      <a href="admissions.html#tarifs">Tarifs</a>
       <a href="admissions.html" class="btn-inscrire">S'inscrire →</a>
     </nav>
   </div>
@@ -451,21 +439,22 @@
 
 <!-- ===== BREADCRUMB ===== -->
 <div class="breadcrumb">
-  <div class="breadcrumb-inner"><span>›</span>Actualités
+  <div class="breadcrumb-inner">
+    <a href="index.html">Accueil</a><span>›</span>Actualités
   </div>
 </div>
 
 <!-- ===== HERO ===== -->
 <div class="hero">
-  <div class="hero-meta">Juin 2026 · Fin d'année scolaire</div>
+  <div class="hero-meta">Juillet 2026 · Résultats &amp; Rentrée</div>
   <h1>Actualités &amp; Vie Scolaire</h1>
-  <p>Examens, événements, informations pratiques — tout ce que les familles de Bela Lekkol doivent savoir.</p>
+  <p>Résultats d'examens, cours de vacances, inscriptions — tout ce que les familles de Bela Lekkol doivent savoir.</p>
   <div class="hero-badges">
-    <span class="hero-badge">📝 Évaluations P5 en cours</span>
-    <span class="hero-badge gold-badge">🎉 Kermesse 27 juin</span>
-    <span class="hero-badge">📋 Bulletins 20 juin</span>
-    <span class="hero-badge">🔨 Travaux en cours</span>
-    <span class="hero-badge">📅 30 juin — Fin inscriptions 2026-27</span>
+    <span class="hero-badge gold-badge">🏆 CEE : 85,5% de réussite</span>
+    <span class="hero-badge gold-badge">🎓 BEPC : 35/41 admis</span>
+    <span class="hero-badge">☀️ Cours de vacances ouverts</span>
+    <span class="hero-badge">📋 Inscriptions 2026-27 en cours</span>
+    <span class="hero-badge">🏅 Meilleur rapport qualité/prix</span>
   </div>
 </div>
 
@@ -488,6 +477,230 @@
   <div class="articles">
 
     <!-- ======================================
+         🏆 RÉSULTATS CEE 2026
+    ======================================= -->
+    <div class="card-event">
+      <span class="tag">🏆 Résultats Officiels · Juillet 2026</span>
+      <div class="date-pill">📅 Juillet 2026 — Session officielle</div>
+      <h2>CEE 2026 : 85,5 % de réussite — Félicitations à nos élèves !</h2>
+      <p>Bela Lekkol Montessori est fier d'annoncer un taux de réussite de <strong>85,5 %</strong> au Certificat d'Études Élémentaires (CEE) pour la session 2026. Ce résultat exceptionnel témoigne de la qualité de l'encadrement pédagogique et de l'engagement de nos élèves et de leurs familles.</p>
+      <p>Toutes nos félicitations aux lauréats et un grand merci à l'équipe enseignante du Primaire pour leur dévouement tout au long de l'année.</p>
+      <div class="card-actions">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20f%C3%A9licite%20Bela%20Lekkol%20pour%20les%20r%C3%A9sultats%20du%20CEE%202026%20!" class="btn-white">📲 Nous féliciter</a>
+        <a href="admissions.html" class="btn-ghost-white">Inscrire mon enfant →</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         🎓 RÉSULTATS BREVET 2026
+    ======================================= -->
+    <div class="card" style="border-left: 4px solid var(--green); background: var(--green-light);">
+      <div class="card-icon" style="font-size:1.8rem; margin-bottom:.5rem;">🎓</div>
+      <div class="card-tags">
+        <span class="tag-base tag-green">Résultats Officiels</span>
+        <span class="tag-base tag-grey">Collège · 10ème</span>
+        <span class="tag-base tag-grey">Brevet 2026</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026</div>
+      <h2>BEPC-EG 2026 : 35 élèves admis sur 41 — 85,35 % de réussite !</h2>
+      <p>Nos élèves de <strong>10ème année</strong> ont brillé au Brevet des collèges (BEPC-EG 2026) : <strong>35 candidats admis sur 41</strong>, soit <strong>85,35 %</strong> de réussite. Résultats officiels — IRE Conakry, sur 26 416 candidats au total.</p>
+      <div style="display:flex; gap:1rem; margin:.75rem 0; flex-wrap:wrap;">
+        <div style="background:#E8F5E9; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#1B5E20;">15</div>
+          <div style="font-size:.75rem; color:#388E3C; font-weight:500;">Mention Assez Bien</div>
+        </div>
+        <div style="background:#FFF8E1; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#795548;">20</div>
+          <div style="font-size:.75rem; color:#8D6E63; font-weight:500;">Admis sans mention</div>
+        </div>
+        <div style="background:#E3F2FD; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#1565C0;">35</div>
+          <div style="font-size:.75rem; color:#1976D2; font-weight:500;">Total admis</div>
+        </div>
+      </div>
+      <details style="margin:.75rem 0;">
+        <summary style="cursor:pointer; font-weight:600; color:var(--green-dark); padding:.5rem 0; font-size:.9rem;">📋 Voir la liste des 35 admis (résultats officiels)</summary>
+        <div style="overflow-x:auto; margin-top:.75rem;">
+          <table style="width:100%; border-collapse:collapse; font-size:.78rem;">
+            <thead>
+              <tr style="background:#1B5E20; color:#fff;">
+                <th style="padding:.4rem .6rem; text-align:left;">Rang IRE</th>
+                <th style="padding:.4rem .6rem; text-align:left;">Nom et Prénoms</th>
+                <th style="padding:.4rem .6rem; text-align:left;">Mention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">325</td><td>MARIAMA DIOULDE SOUARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">773</td><td>MAMADOU MALAL DIALLO</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">1 786</td><td>BAILA THIAM</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">1 826</td><td>THIERNO MAMADOU BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">2 190</td><td>MANTY OULARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">2 190</td><td>ABDOULAYE NABE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">4 663</td><td>IMRANE HASSANE MOUMOUNI</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">5 449</td><td>FATOUMATA LAILA CAMARA</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">6 220</td><td>SALEMATOU LAMARANA BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">6 220</td><td>MARIAMA KINDY BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">7 113</td><td>KADIATOU SOUMAH</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">7 113</td><td>HADJA SITAN OULARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">8 021</td><td>MARIAME CAMILLE IV FOFANA</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">9 046</td><td>LALA AICHA DIABY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">9 046</td><td>FATOUMATA BINTA DIALLO</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">9 967</td><td>SARATA MOHAMED DIANE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">10 020</td><td>AISSATOU TOKO BAH</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">10 604</td><td>ABDOURAHMANE CONDE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">11 266</td><td>RAMATOULAYE BARRY</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">13 530</td><td>SALOU TOURE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">14 275</td><td>DENISSE AIMEE BARRY</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 583</td><td>SALOU CISSE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">15 683</td><td>MOHAMED CISSE</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 895</td><td>MAIMOUNA BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">15 895</td><td>OUSMANE SOW</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 895</td><td>MARIAMA DIOULDE DIALLO</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">16 809</td><td>ABDOUL KARIM CISSE</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">19 038</td><td>ABOUBACAR KOUROUMA</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">21 713</td><td>ROUGUIATOU DIALLO</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">23 023</td><td>ABDOULAYE DIALLO</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">23 805</td><td>SALEMATOU BANGOURA</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">23 923</td><td>ABDOURAHAMANE BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">24 998</td><td>MAMADOU CELLOU DIALLO</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">25 461</td><td>AMADOU LAMARANA BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">26 142</td><td>ABDOULAYE CONDE</td><td>Admis</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.72rem; color:#888; margin-top:.5rem;">Source : Résultats BEPC-EG-2026 officiels — IRE Conakry</p>
+        </div>
+      </details>
+      <div class="card-footer">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20inscrire%20mon%20enfant%20en%20vue%20du%20brevet." class="btn-green">📲 Inscrire mon enfant</a>
+        <a href="programs.html" class="btn-outline">Voir nos programmes Collège</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         ☀️ COURS DE VACANCES
+    ======================================= -->
+    <div class="card card-info-left">
+      <div class="card-icon">☀️</div>
+      <div class="card-tags">
+        <span class="tag-base tag-gold">Cours de vacances</span>
+        <span class="tag-base tag-grey">Juillet – Août 2026</span>
+        <span class="tag-base tag-grey">Tous niveaux</span>
+      </div>
+      <div class="card-date">Juillet – Août 2026 · En cours</div>
+      <h2>Cours de vacances 2026 — Rattrapages, renforcement &amp; préparation à la rentrée</h2>
+      <p>Bela Lekkol Montessori propose des <strong>cours de vacances intensifs</strong> tout au long des mois de juillet et août 2026. Ces cours s'adressent aux élèves souhaitant <strong>combler des lacunes</strong>, <strong>se préparer à passer dans la classe supérieure</strong>, ou tout simplement <strong>aborder la rentrée 2026-2027 avec confiance</strong>.</p>
+      <p>📚 Matières disponibles : Français, Mathématiques, Sciences, Anglais, Arabe. Groupes de niveau réduits pour un suivi optimal.</p>
+      <div class="card-footer">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20inscrire%20mon%20enfant%20aux%20cours%20de%20vacances." class="btn-green">📲 S'inscrire aux cours de vacances</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         📋 INSCRIPTIONS JUILLET — EN COURS
+    ======================================= -->
+    <div class="card-event" style="background: linear-gradient(135deg,#0B2060,#1a3a8f);">
+      <span class="tag">📋 Inscriptions · Juillet 2026</span>
+      <div class="date-pill">📅 Rentrée septembre 2026</div>
+      <h2>Inscriptions 2026–2027 : places disponibles, inscrivez-vous dès maintenant !</h2>
+      <p>Les inscriptions pour l'année scolaire <strong>2026-2027</strong> sont actuellement <strong>en cours</strong>. Les places se remplissent rapidement — n'attendez pas la dernière minute pour garantir une place à votre enfant à Bela Lekkol Montessori.</p>
+      <p>✅ Tests d'admission <strong>gratuits</strong> · ✅ Frais de dossier <strong>gratuits</strong> · ✅ Paiements en <strong>3 ou 4 tranches</strong><br>🎁 Inscription <strong>gratuite</strong> si vous parrainez un autre élève.</p>
+      <div class="card-actions">
+        <a href="admissions.html" class="btn-white">📋 S'inscrire maintenant</a>
+        <a href="admissions.html#tarifs" class="btn-ghost-white">Voir les tarifs →</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         🏅 COMPARATIF ÉCOLES PRIVÉES CONAKRY
+    ======================================= -->
+    <div class="card">
+      <div class="card-tags">
+        <span class="tag-base tag-gold">Qualité &amp; Tarifs</span>
+        <span class="tag-base tag-green">Pédagogie Montessori</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026</div>
+      <h2>Pourquoi choisir Bela Lekkol ? Qualité, pédagogie et tarifs comparés aux autres écoles privées de Conakry</h2>
+      <p>À Conakry, de nombreuses familles cherchent une école privée de qualité sans sacrifier leur budget. Bela Lekkol Montessori offre un positionnement unique : <strong>un niveau d'excellence franco-guinéen, une pédagogie Montessori éprouvée, et des tarifs accessibles</strong>.</p>
+
+      <div style="overflow-x:auto; margin: .9rem 0;">
+        <table style="width:100%; border-collapse:collapse; font-size:.82rem;">
+          <thead>
+            <tr style="background:var(--green); color:var(--white);">
+              <th style="padding:.5rem .7rem; text-align:left;">Critère</th>
+              <th style="padding:.5rem .7rem; text-align:center;">Autres écoles privées</th>
+              <th style="padding:.5rem .7rem; text-align:center; background:var(--gold); color:#212121;">✅ Bela Lekkol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Pédagogie Montessori</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Rarement</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Certifiée</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Club IA &amp; Numérique</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Non disponible</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Unique à Conakry</td>
+            </tr>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Résultats examens 2026</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">Variable</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">85% CEE · 85% Brevet</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Tarifs annuels</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">5 000 000 – 15 000 000+ GNF</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">Dès 5 450 000 GNF</td>
+            </tr>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Suivi personnalisé</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">Partiel</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Systématique</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Réseau Institut Français</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Non</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Partenaire</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.83rem; color:var(--text-light); font-style:italic;">L'excellence pédagogique ne devrait pas être réservée à quelques-uns. À Bela Lekkol, elle est accessible à toutes les familles de Conakry.</p>
+      <div class="card-footer">
+        <a href="admissions.html" class="btn-green">S'inscrire pour 2026-2027</a>
+        <a href="admissions.html#tarifs" class="btn-outline">Comparer les tarifs</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         👩‍🏫 RECRUTEMENT PROFESSEURS 2027-2028
+    ======================================= -->
+    <div class="card card-info-left" style="border-left-color: var(--blue);">
+      <div class="card-icon">👩‍🏫</div>
+      <div class="card-tags">
+        <span class="tag-base tag-blue">Recrutement</span>
+        <span class="tag-base tag-grey">Année 2027-2028</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026 · Offre d'emploi</div>
+      <h2>Bela Lekkol Montessori recrute des professeurs pour 2027-2028</h2>
+      <p>Dans le cadre de son développement et de son engagement constant pour l'<strong>amélioration de la qualité de l'enseignement</strong>, Bela Lekkol Montessori ouvre ses recrutements pour l'année scolaire <strong>2027-2028</strong>.</p>
+      <p>Nous recherchons des enseignants <strong>passionnés, rigoureux et bienveillants</strong>, partageant les valeurs de la pédagogie Montessori et prêts à s'investir dans un projet éducatif exigeant et innovant.</p>
+      <p>📩 <strong>Envoyez votre CV et une lettre de motivation</strong> à :<br>
+      <a href="mailto:belalekkol.montessori@gmail.com" style="color:var(--blue); font-weight:700;">belalekkol.montessori@gmail.com</a></p>
+      <div class="card-footer">
+        <a href="mailto:belalekkol.montessori@gmail.com?subject=Candidature%20enseignant%20BLM%202027-2028" class="btn-green">📩 Envoyer ma candidature</a>
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20souhaite%20postuler%20comme%20enseignant%20à%20Bela%20Lekkol%20pour%202027-2028." class="btn-outline">📲 Contacter par WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         JUIN 2026 — Archives
+    ======================================= -->
+
+    <!-- ======================================
          ALERTE — 10ème BREVET BLANC
     ======================================= -->
     <div class="card-alert">
@@ -499,7 +712,7 @@
         <span class="tag-base tag-grey">Juin 2026</span>
       </div>
       <h2>Brevet Blanc : certains élèves de 10ème doivent redoubler d'efforts</h2>
-      <p>Les résultats du Brevet Blanc révèlent des <strong>performances insuffisantes</strong> pour une partie des élèves de 10ème. La direction de Bela Lekkol rappelle à ces élèves et à leurs familles l'urgence de la situation : <strong>la période de révision est décisive</strong>. Des séances de soutien et de révision intensive sont organisées jusqu'à la date des épreuves officielles.</p>
+      <p>Les résultats du Brevet Blanc révèlent des <strong>performances insuffisantes</strong> pour une partie des élèves de 10ème. La direction de Bela Lekkol rappelle à ces élèves et à leurs familles l'urgence de la situation : <strong>la période de révision est decisive</strong>. Des séances de soutien et de révision intensive sont organisées jusqu'à la date des épreuves officielles.</p>
       <p><strong>Message aux parents concernés :</strong> Rapprochez-vous de la direction ou de l'enseignant référent pour un accompagnement personnalisé. La réussite de votre enfant dépend aussi de la mobilisation à la maison.</p>
       <div class="card-footer">
         <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20un%20suivi%20pour%20mon%20enfant%20en%2010%C3%A8me." class="btn-green">📲 Contacter la direction</a>
@@ -669,69 +882,59 @@
   <!-- ===== SIDEBAR ===== -->
   <aside class="sidebar">
 
-    <!-- Calendrier juin -->
+    <!-- Calendrier juillet -->
     <div class="widget">
-      <div class="widget-header">📅 Calendrier de juin 2026</div>
+      <div class="widget-header">📅 Calendrier de juillet 2026</div>
       <div class="widget-body">
-        <div class="cal-month"><strong>Juin 2026 — Fin d'année</strong></div>
+        <div class="cal-month"><strong>Juillet 2026 — Résultats &amp; Vacances</strong></div>
 
         <div class="cal-event">
-          <div class="cal-day">
-            7<span>juin</span>
+          <div class="cal-day gold-day">
+            Juil<span>2026</span>
           </div>
           <div class="cal-info">
-            <strong>Début des travaux de rénovation</strong>
-            <small>Embellissement — jusqu'au 30 juin</small>
-          </div>
-        </div>
-
-        <div class="cal-event">
-          <div class="cal-day">
-            7<span>juin</span>
-          </div>
-          <div class="cal-info">
-            <strong>Évaluations P5 — Primaire</strong>
-            <small>CP · CE1 · CE2 · CM1</small>
+            <strong>🏆 Résultats CEE publiés</strong>
+            <small>85,5 % de réussite — Bela Lekkol</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day gold-day">
-            18<span>juin</span>
+            Juil<span>2026</span>
           </div>
           <div class="cal-info">
-            <strong>Examens nationaux</strong>
-            <small>BEPC · BAC · Entrée 7ème</small>
+            <strong>🎓 Résultats BEPC</strong>
+            <small>35/41 admis — 85,35 %</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day">
-            20<span>juin</span>
+            Juil<span>Août</span>
           </div>
           <div class="cal-info">
-            <strong>Remise des bulletins</strong>
-            <small>Primaire + livrets Maternelle</small>
+            <strong>☀️ Cours de vacances</strong>
+            <small>Rattrapages &amp; renforcement — tous niveaux</small>
+          </div>
+        </div>
+
+        <div class="cal-event">
+          <div class="cal-day">
+            Juil<span>2026</span>
+          </div>
+          <div class="cal-info">
+            <strong>📋 Inscriptions en cours</strong>
+            <small>2026-2027 — Places limitées</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day gold-day">
-            27<span>juin</span>
+            Sep<span>2026</span>
           </div>
           <div class="cal-info">
-            <strong>🎉 KERMESSE</strong>
-            <small>Fête de fin d'année — toute l'école</small>
-          </div>
-        </div>
-
-        <div class="cal-event">
-          <div class="cal-day">
-            30<span>juin</span>
-          </div>
-          <div class="cal-info">
-            <strong>Clôture inscriptions 2026-27</strong>
-            <small>Dernière date pour s'inscrire</small>
+            <strong>🏫 Rentrée scolaire</strong>
+            <small>Année 2026-2027 — Bela Lekkol</small>
           </div>
         </div>
       </div>
@@ -766,7 +969,7 @@
       <div class="widget-header" style="background:var(--gold); color:#212121;">📋 Inscriptions 2026–2027</div>
       <div class="widget-body" style="text-align:center;">
         <p style="font-size:.85rem; margin-bottom:.7rem; color:var(--text-light);">Tests d'admission <strong>gratuits</strong>. Places limitées.</p>
-        <p style="font-size:.8rem; color:var(--red); font-weight:700; margin-bottom:.8rem;">⏳ Clôture : 30 juin 2026</p>
+        <p style="font-size:.8rem; color:var(--green-dark); font-weight:700; margin-bottom:.8rem;">✅ Inscriptions ouvertes — Places limitées</p>
         <a href="admissions.html" class="btn-green" style="display:block; text-align:center; padding:.6rem;">S'inscrire maintenant →</a>
       </div>
     </div>
@@ -868,21 +1071,5 @@
   }
 </script>
 
-<script>
-(function(){
-  var nav = document.querySelector('header nav');
-  var btn = document.querySelector('header .hamburger');
-  if(!nav) return;
-  nav.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){ nav.classList.remove('open'); if(btn) btn.innerHTML='&#9776;'; });
-  });
-  document.addEventListener('click', function(e){
-    if(nav.classList.contains('open') && !nav.contains(e.target) && e.target !== btn && !btn.contains(e.target)){
-      nav.classList.remove('open');
-      if(btn) btn.innerHTML='&#9776;';
-    }
-  });
-})();
-</script>
 </body>
 </html>
