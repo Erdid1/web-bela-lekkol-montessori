@@ -27,3 +27,6 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+
+# Fichiers temporaires Vite
+vite.config.js.timestamp-*
