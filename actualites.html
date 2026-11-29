@@ -417,6 +417,16 @@
     .blm-archives .arch-title{font-family:"Playfair Display",serif;font-size:1.15rem;font-weight:700;color:#0B1F4B;}
     .blm-archives .arch-sub{font-size:.85rem;color:#6b7280;}
     .blm-archives .arch-list{padding:1.2rem;display:flex;flex-direction:column;gap:1.5rem;opacity:.92;}
+
+    /* Calendrier & EDT */
+    .cal-dates{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin:.4rem 0 .4rem}
+    .cal-dates div{background:#faf7f0;border-left:3px solid #C8A951;border-radius:6px;padding:.45rem .7rem;font-size:.85rem;line-height:1.35}
+    .cal-dates b{display:block;color:#0B1F4B}
+    .cal-dates span{color:#555}
+    .edt-grid{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0 .3rem}
+    .edt-btn{display:inline-block;padding:.4rem .85rem;border-radius:20px;border:1.5px solid #0B1F4B;color:#0B1F4B;font-weight:600;font-size:.82rem;text-decoration:none;transition:.2s}
+    .edt-btn:hover{background:#0B1F4B;color:#fff}
+    @media(max-width:600px){.cal-dates{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -462,6 +472,7 @@
     <span class="hero-badge gold-badge">📚 Nouveaux manuels BLM</span>
     <span class="hero-badge gold-badge">🏆 CEE 2026 : 85,5% de réussite</span>
     <span class="hero-badge gold-badge">🎓 BEPC 2026 : 35/41 admis</span>
+    <span class="hero-badge">🗓️ Calendrier des évaluations</span>
     <span class="hero-badge">📋 Inscriptions 2026-27 en cours</span>
   </div>
 </div>
@@ -514,6 +525,49 @@
       <div class="card-footer">
         <a href="innovation.html#manuels" class="btn-green">Découvrir nos manuels</a>
         <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20en%20savoir%20plus%20sur%20les%20manuels%20de%20Bela%20Lekkol." class="btn-outline">📲 Nous écrire</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         CALENDRIER DES ÉVALUATIONS & EMPLOIS DU TEMPS 2026-2027
+    ======================================= -->
+    <div class="card card-info-left" id="calendrier">
+      <div class="card-icon">🗓️</div>
+      <div class="card-tags">
+        <span class="tag-base tag-blue">Pour les élèves et les parents</span>
+        <span class="tag-base tag-grey">Toutes les classes</span>
+        <span class="tag-base tag-grey">Année 2026-2027</span>
+      </div>
+      <div class="card-date">Année scolaire 2026-2027</div>
+      <h2>Calendrier des évaluations 2026-2027 et emplois du temps du collège et du lycée</h2>
+      <p>Pour que chaque élève s'organise et que chaque famille suive le travail de son enfant, Bela Lekkol publie son <strong>calendrier commun des évaluations</strong>, construit selon les progressions officielles de l'INRAP. Les évaluations mensuelles ont lieu pendant la séance habituelle : <strong>une heure d'évaluation, puis la leçon continue</strong>. Aucune leçon n'est supprimée.</p>
+      <a href="/documents/calendrier_evaluations_2026-2027.jpg" target="_blank" rel="noopener"><img src="/documents/calendrier_evaluations_2026-2027.jpg" alt="Calendrier standard des évaluations, année scolaire 2026-2027, Bela Lekkol Montessori" loading="lazy" style="width:100%;border-radius:10px;box-shadow:0 6px 18px rgba(11,31,75,.15);margin:.6rem 0 1rem;display:block"></a>
+      <div class="cal-dates">
+        <div><b>21 – 24 déc. 2026</b><span>Composition du 1<sup>er</sup> trimestre</span></div>
+        <div><b>11 – 16 janv. 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>22 – 27 févr. 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>22 – 27 mars 2027</b><span>Composition du 2<sup>e</sup> trimestre</span></div>
+        <div><b>19 – 24 avril 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>10 – 15 mai 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>17 – 21 mai 2027</b><span>Examens blancs (classes d'examen)</span></div>
+        <div><b>1<sup>er</sup> – 4 juin 2027</b><span>Composition du 3<sup>e</sup> trimestre</span></div>
+      </div>
+      <p style="margin-top:1rem"><strong>Emplois du temps du collège et du lycée</strong> : choisissez la classe de votre enfant.</p>
+      <div class="edt-grid">
+          <a href="/documents/edt/EDT_7e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">7e</a>
+          <a href="/documents/edt/EDT_8e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">8e</a>
+          <a href="/documents/edt/EDT_9e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">9e</a>
+          <a href="/documents/edt/EDT_10e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">10e</a>
+          <a href="/documents/edt/EDT_11e-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">11e SL</a>
+          <a href="/documents/edt/EDT_11e-SM_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">11e SM</a>
+          <a href="/documents/edt/EDT_12e-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">12e SL</a>
+          <a href="/documents/edt/EDT_12e-SM-SE_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">12e SM/SE</a>
+          <a href="/documents/edt/EDT_Terminale-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">Terminale SL</a>
+          <a href="/documents/edt/EDT_Terminale-SM-SE_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">Terminale SM/SE</a>
+      </div>
+      <div class="card-footer">
+        <a href="/documents/Calendrier_evaluations_2026-2027.pdf" target="_blank" rel="noopener" class="btn-green">📥 Télécharger le calendrier (PDF)</a>
+        <a href="/documents/Emplois_du_temps_2026-2027_college_lycee.pdf" target="_blank" rel="noopener" class="btn-outline">📥 Tous les emplois du temps (PDF)</a>
       </div>
     </div>
 
@@ -750,61 +804,53 @@
   <!-- ===== SIDEBAR ===== -->
   <aside class="sidebar">
 
-    <!-- Calendrier juillet -->
+    <!-- Calendrier des évaluations -->
     <div class="widget">
-      <div class="widget-header">📅 Calendrier de juillet 2026</div>
+      <div class="widget-header">📅 Prochaines évaluations</div>
       <div class="widget-body">
-        <div class="cal-month"><strong>Juillet 2026 — Résultats &amp; Vacances</strong></div>
+        <div class="cal-month"><strong>Année scolaire 2026-2027</strong></div>
 
         <div class="cal-event">
           <div class="cal-day gold-day">
-            Juil<span>2026</span>
+            21<span>déc.</span>
           </div>
           <div class="cal-info">
-            <strong>🏆 Résultats CEE publiés</strong>
-            <small>85,5 % de réussite — Bela Lekkol</small>
-          </div>
-        </div>
-
-        <div class="cal-event">
-          <div class="cal-day gold-day">
-            Juil<span>2026</span>
-          </div>
-          <div class="cal-info">
-            <strong>🎓 Résultats BEPC</strong>
-            <small>35/41 admis — 85,35 %</small>
+            <strong>Composition du 1<sup>er</sup> trimestre</strong>
+            <small>21 – 24 décembre · toutes les classes</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day">
-            Juil<span>Août</span>
+            11<span>janv.</span>
           </div>
           <div class="cal-info">
-            <strong>☀️ Cours de vacances</strong>
-            <small>Rattrapages &amp; renforcement — tous niveaux</small>
+            <strong>Évaluation mensuelle</strong>
+            <small>11 – 16 janvier 2027</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day">
-            Juil<span>2026</span>
+            22<span>févr.</span>
           </div>
           <div class="cal-info">
-            <strong>📋 Inscriptions en cours</strong>
-            <small>2026-2027 — Places limitées</small>
+            <strong>Évaluation mensuelle</strong>
+            <small>22 – 27 février 2027</small>
           </div>
         </div>
 
         <div class="cal-event">
           <div class="cal-day gold-day">
-            Sep<span>2026</span>
+            22<span>mars</span>
           </div>
           <div class="cal-info">
-            <strong>🏫 Rentrée scolaire</strong>
-            <small>Année 2026-2027 — Bela Lekkol</small>
+            <strong>Composition du 2<sup>e</sup> trimestre</strong>
+            <small>22 – 27 mars 2027</small>
           </div>
         </div>
+
+        <a href="#calendrier" class="btn-green" style="display:block;text-align:center;padding:.55rem;margin-top:.6rem;">Voir tout le calendrier →</a>
       </div>
     </div>
 
