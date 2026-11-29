@@ -386,6 +386,62 @@
             </div>
         </section>
 
+<!-- ===== NOS MANUELS & FASCICULES (ajout novembre 2026) ===== -->
+        <style>
+            .blm-manuels .covers{display:grid;grid-template-columns:repeat(5,1fr);gap:1.25rem;margin:2.5rem 0 1rem}
+            .blm-manuels .covers.fasc{grid-template-columns:repeat(3,1fr);max-width:820px;margin-left:auto;margin-right:auto}
+            .blm-manuels figure{margin:0;text-align:center}
+            .blm-manuels figure img{width:100%;height:auto;display:block;border-radius:.6rem;box-shadow:var(--shadow-lg);transition:var(--transition)}
+            .blm-manuels figure img:hover{transform:translateY(-6px)}
+            .blm-manuels figcaption{margin-top:.75rem;font-weight:600;color:var(--primary);font-size:.95rem}
+            .blm-manuels figcaption small{display:block;font-weight:400;color:var(--text-light);font-size:.8rem}
+            .blm-manuels .lead{max-width:780px;margin:0 auto;text-align:center;color:var(--text-light);font-size:1.05rem;line-height:1.7}
+            .blm-manuels .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
+            .blm-manuels .pillar{background:white;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);border-top:4px solid var(--gold)}
+            .blm-manuels .pillar h4{color:var(--primary);margin-bottom:.5rem}
+            .blm-manuels .pillar p{color:var(--text-light);font-size:.95rem;line-height:1.6;margin:0}
+            .blm-manuels .sub{margin-top:4rem}
+            @media(max-width:900px){.blm-manuels .covers{grid-template-columns:repeat(3,1fr)}.blm-manuels .pillars{grid-template-columns:1fr}}
+            @media(max-width:560px){.blm-manuels .covers,.blm-manuels .covers.fasc{grid-template-columns:repeat(2,1fr)}}
+        </style>
+        <section id="manuels" class="section-padding blm-manuels" style="background:var(--cream);">
+            <div class="container">
+                <div class="text-center section-header-premium" style="margin-bottom:1.5rem;">
+                    <span class="section-label">Innovation pédagogique en marche</span>
+                    <h2>Nos manuels, <em>conçus à Bela Lekkol</em></h2>
+                    <div class="gold-bar" style="margin:0.8rem auto 0;"></div>
+                </div>
+                <p class="lead">Depuis la rentrée 2026-2027, chaque élève du primaire travaille avec des manuels de français écrits par l'école elle-même. Ils sont fidèles au programme français et ancrés dans la réalité guinéenne : les textes, les prénoms et les paysages sont ceux de nos élèves.</p>
+
+                <div class="covers">
+                    <figure><img src="/manuels/manuel_cp.jpg" alt="Couverture du manuel J'apprends à lire, CP" loading="lazy"><figcaption>CP<small>J'apprends à lire</small></figcaption></figure>
+                    <figure><img src="/manuels/manuel_ce1.jpg" alt="Couverture du manuel Mes Lectures, CE1" loading="lazy"><figcaption>CE1<small>Mes Lectures</small></figcaption></figure>
+                    <figure><img src="/manuels/manuel_ce2.jpg" alt="Couverture du manuel Mes Lectures, CE2" loading="lazy"><figcaption>CE2<small>Mes Lectures</small></figcaption></figure>
+                    <figure><img src="/manuels/manuel_cm1.jpg" alt="Couverture du manuel Mes Lectures, CM1" loading="lazy"><figcaption>CM1<small>Mes Lectures</small></figcaption></figure>
+                    <figure><img src="/manuels/manuel_cm2.jpg" alt="Couverture du manuel Mes Lectures, CM2" loading="lazy"><figcaption>CM2<small>Mes Lectures</small></figcaption></figure>
+                </div>
+
+                <div class="sub text-center section-header-premium" style="margin-bottom:1.5rem;">
+                    <span class="section-label">Collège et lycée</span>
+                    <h2>Un trio pour <em>chaque matière</em></h2>
+                    <div class="gold-bar" style="margin:0.8rem auto 0;"></div>
+                </div>
+                <p class="lead">Au collège et au lycée, chaque matière dispose, pour chaque trimestre, de trois fascicules qui disent exactement la même chose : un classeur pour le professeur, un cours pour l'élève et un fascicule d'évaluations. Exemple ci-dessous : les mathématiques de 10e année, premier trimestre.</p>
+
+                <div class="covers fasc">
+                    <figure><img src="/manuels/fascicule_professeur.jpg" alt="Couverture du classeur du professeur, Mathématiques 10e" loading="lazy"><figcaption>Professeur<small>Préparation de chaque séance</small></figcaption></figure>
+                    <figure><img src="/manuels/fascicule_eleve.jpg" alt="Couverture du classeur de l'élève, Mathématiques 10e" loading="lazy"><figcaption>Élève<small>Cours, traces écrites, exercices</small></figcaption></figure>
+                    <figure><img src="/manuels/fascicule_evaluations.jpg" alt="Couverture du fascicule d'évaluations, Mathématiques 10e" loading="lazy"><figcaption>Évaluations<small>Sujets mensuels et corrigés</small></figcaption></figure>
+                </div>
+
+                <div class="pillars">
+                    <div class="pillar"><h4><i class="fas fa-book-open" style="color:var(--gold);margin-right:.4rem"></i>Un même contenu</h4><p>Le professeur, l'élève et l'évaluation s'appuient sur les mêmes leçons, les mêmes traces écrites et les mêmes exercices. Rien n'est laissé au hasard.</p></div>
+                    <div class="pillar"><h4><i class="fas fa-qrcode" style="color:var(--gold);margin-right:.4rem"></i>Des QR codes vidéo</h4><p>Les fiches renvoient par QR code vers des vidéos choisies pour revoir une notion à la maison, avec les parents.</p></div>
+                    <div class="pillar"><h4><i class="fas fa-earth-africa" style="color:var(--gold);margin-right:.4rem"></i>Pensés pour la Guinée</h4><p>Programmes officiels guinéens et français, exemples locaux, et une préparation rigoureuse aux examens nationaux.</p></div>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA -->
         <section class="cta-section">
             <div class="container" data-aos>
