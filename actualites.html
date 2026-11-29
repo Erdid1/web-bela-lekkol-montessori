@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actualités — Bela Lekkol Montessori | Conakry</title>
+  <meta name="description" content="Actualités Bela Lekkol Montessori : nos manuels conçus à l'école et qui valorisent la Guinée, 85,5% au CEE, 85,35% au BEPC, inscriptions en cours. Kipé, Conakry.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://blmlecolefrancaise.com/actualites.html">
+  <meta property="og:title" content="Actualités — Bela Lekkol Montessori Conakry">
+  <meta property="og:description" content="Novembre 2026 : nos manuels et fascicules conçus à Bela Lekkol · 85,5% au CEE · 85,35% au BEPC · Inscriptions 2026-2027 en cours — Kipé, Conakry.">
+  <meta property="og:image" content="https://blmlecolefrancaise.com/logo_officiel.jpg">
+  <meta property="og:type" content="website">
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f6f8;
+      color: #212121;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; }
+
+    /* ===== PALETTE ===== */
+    :root {
+      --green: #2E7D32;
+      --green-dark: #1B5E20;
+      --green-light: #E8F5E9;
+      --gold: #F9A825;
+      --gold-light: #FFF8E1;
+      --red: #C62828;
+      --red-light: #FFEBEE;
+      --blue: #1565C0;
+      --blue-light: #E3F2FD;
+      --text: #212121;
+      --text-light: #616161;
+      --border: #E0E0E0;
+      --white: #FFFFFF;
+      --bg: #f5f6f8;
+    }
+
+    /* ===== HEADER / NAV — Tubelight glassmorphism ===== */
+    header {
+      background: rgba(11,31,75,0.90);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(200,169,81,0.18);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      transition: background .4s ease, box-shadow .4s ease;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent 0%, rgba(200,169,81,0.1) 20%, #C8A951 50%, rgba(200,169,81,0.1) 80%, transparent 100%);
+      background-size: 200% 100%;
+      animation: shimmer-hdr 4s ease-in-out infinite;
+    }
+    @keyframes shimmer-hdr {
+      0%   { background-position: 200% 0; opacity:.5; }
+      50%  { background-position: 0%   0; opacity:1;  }
+      100% { background-position:-200% 0; opacity:.5; }
+    }
+    header.scrolled {
+      background: rgba(255,255,255,0.96);
+      box-shadow: 0 4px 24px -4px rgba(11,31,75,0.12);
+    }
+    header.scrolled::after {
+      background: linear-gradient(90deg, transparent 0%, rgba(46,125,50,0.1) 20%, #2E7D32 50%, rgba(46,125,50,0.1) 80%, transparent 100%);
+      background-size: 200% 100%;
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 1rem;
+    }
+    .logo-block { display: flex; align-items: center; gap: .7rem; flex-shrink: 0; text-decoration: none; }
+    .logo-circle {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg,#1B5E20,#2E7D32);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: .95rem;
+      letter-spacing: -.5px;
+      box-shadow: 0 0 14px rgba(46,125,50,0.35);
+      flex-shrink: 0;
+    }
+    .logo-text { line-height: 1.2; }
+    .logo-text strong { display: block; font-size: .93rem; color: rgba(255,255,255,0.92); font-weight: 700; }
+    .logo-text span { font-size: .70rem; color: rgba(255,255,255,0.52); }
+    header.scrolled .logo-text strong { color: var(--green-dark); }
+    header.scrolled .logo-text span   { color: var(--text-light); }
+
+    /* Nav avec pill indicator */
+    nav { display: flex; align-items: center; gap: 2px; flex-wrap: wrap; position: relative; padding: 3px; }
+    nav a {
+      padding: .42rem .7rem;
+      border-radius: 9999px;
+      font-size: .80rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.72);
+      white-space: nowrap;
+      position: relative; z-index: 1;
+      transition: color .2s ease;
+      text-decoration: none;
+    }
+    nav a:hover { color: #C8A951; }
+    nav a.active { color: #C8A951; text-shadow: 0 0 16px rgba(200,169,81,0.5); }
+    header.scrolled nav a { color: var(--text-light); }
+    header.scrolled nav a:hover { color: var(--green-dark); }
+    header.scrolled nav a.active { color: var(--green-dark); font-weight: 700; text-shadow: none; }
+
+    /* Pill tubelight */
+    .nav-pill {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      height: calc(100% - 6px); border-radius: 9999px;
+      background: rgba(200,169,81,0.12);
+      border: 1px solid rgba(200,169,81,0.28);
+      box-shadow: 0 0 12px rgba(200,169,81,0.22), inset 0 1px 0 rgba(255,255,255,0.06);
+      transition: left .32s cubic-bezier(.4,0,.2,1), width .32s cubic-bezier(.4,0,.2,1), opacity .2s;
+      pointer-events: none; z-index: 0;
+    }
+    .nav-pill::before {
+      content: ''; position: absolute; top: -3px; left: 10%; width: 80%; height: 2px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, transparent, #C8A951, transparent);
+      opacity: .65; filter: blur(1px);
+    }
+    header.scrolled .nav-pill {
+      background: rgba(46,125,50,0.07); border-color: rgba(46,125,50,0.18);
+      box-shadow: 0 0 10px rgba(46,125,50,0.08);
+    }
+    header.scrolled .nav-pill::before {
+      background: linear-gradient(90deg, transparent, var(--green-dark), transparent); opacity: .4;
+    }
+
+    .btn-inscrire {
+      background: var(--green);
+      color: #fff !important;
+      padding: .45rem 1rem !important;
+      border-radius: 8px !important;
+      font-size: .80rem !important;
+      font-weight: 600 !important;
+      margin-left: .4rem;
+      flex-shrink: 0;
+      transition: background .2s;
+      text-decoration: none;
+    }
+    .btn-inscrire:hover { background: var(--green-dark) !important; }
+    .hamburger {
+      display: none; font-size: 1.3rem; cursor: pointer;
+      background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 7px; color: #fff; padding: .4rem .5rem;
+      transition: background .2s;
+    }
+    .hamburger:hover { background: rgba(255,255,255,0.18); }
+    header.scrolled .hamburger { color: var(--green-dark); background: rgba(46,125,50,0.07); border-color: rgba(46,125,50,0.18); }
+
+    /* ===== BREADCRUMB ===== */
+    .breadcrumb {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: .5rem 0;
+    }
+    .breadcrumb-inner {
+      max-width: 1100px; margin: 0 auto; padding: 0 1.2rem;
+      font-size: .8rem; color: var(--text-light);
+    }
+    .breadcrumb-inner a { color: var(--green); }
+    .breadcrumb-inner a:hover { text-decoration: underline; }
+    .breadcrumb-inner span { margin: 0 .4rem; }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 60%, #388E3C 100%);
+      color: var(--white);
+      padding: 2.5rem 1.2rem 2rem;
+      text-align: center;
+    }
+    .hero-meta { font-size: .82rem; opacity: .8; margin-bottom: .5rem; letter-spacing: .05em; text-transform: uppercase; }
+    .hero h1 { font-size: 1.9rem; font-weight: 800; margin-bottom: .5rem; }
+    .hero p { font-size: .95rem; opacity: .9; max-width: 560px; margin: 0 auto .9rem; }
+    .hero-badges { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+    .hero-badge {
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.35);
+      color: var(--white);
+      border-radius: 20px;
+      padding: .28rem .8rem;
+      font-size: .78rem;
+      font-weight: 600;
+    }
+    .hero-badge.alert-badge { background: var(--red); border-color: var(--red); }
+    .hero-badge.gold-badge { background: var(--gold); border-color: var(--gold); color: #212121; }
+
+    /* ===== FILTERS ===== */
+    .filters-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: .7rem 0;
+      position: sticky;
+      top: 64px;
+      z-index: 90;
+    }
+    .filters-inner {
+      max-width: 1100px; margin: 0 auto; padding: 0 1.2rem;
+      display: flex; gap: .4rem; flex-wrap: wrap;
+    }
+    .filter-btn {
+      background: none;
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: .3rem .85rem;
+      font-size: .8rem;
+      font-weight: 500;
+      cursor: pointer;
+      color: var(--text-light);
+      transition: all .15s;
+    }
+    .filter-btn.active, .filter-btn:hover { background: var(--green); border-color: var(--green); color: var(--white); }
+
+    /* ===== MAIN LAYOUT ===== */
+    .main-wrap {
+      max-width: 1100px; margin: 0 auto;
+      padding: 2rem 1.2rem;
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    /* ===== ARTICLES ===== */
+    .articles { display: flex; flex-direction: column; gap: 1.4rem; }
+
+    /* ----- ALERT card ----- */
+    .card-alert {
+      background: var(--red-light);
+      border: 2px solid var(--red);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      position: relative;
+    }
+    .card-alert .alert-banner {
+      display: flex; align-items: center; gap: .5rem;
+      background: var(--red);
+      color: var(--white);
+      font-weight: 700; font-size: .78rem; letter-spacing: .07em;
+      padding: .3rem .8rem;
+      border-radius: 6px;
+      margin-bottom: .9rem;
+      width: fit-content;
+      text-transform: uppercase;
+    }
+    .card-alert .alert-banner::before { content: "⚠️"; font-size: 1rem; }
+    .card-alert h2 { font-size: 1.2rem; color: var(--red); margin-bottom: .5rem; }
+    .card-alert p { font-size: .9rem; color: #4a1a1a; }
+    .card-alert .card-footer { margin-top: 1rem; }
+
+    /* ----- Event/kermesse card ----- */
+    .card-event {
+      background: linear-gradient(135deg, #1B5E20 0%, var(--green) 100%);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      color: var(--white);
+    }
+    .card-event .tag { background: var(--gold); color: #212121; border-radius: 20px; padding: .2rem .7rem; font-size: .75rem; font-weight: 700; display: inline-block; margin-bottom: .7rem; }
+    .card-event h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .4rem; }
+    .card-event .date-pill { display: inline-flex; align-items: center; gap: .4rem; background: rgba(255,255,255,.2); border-radius: 20px; padding: .2rem .75rem; font-size: .8rem; margin-bottom: .6rem; }
+    .card-event p { font-size: .9rem; opacity: .92; margin-bottom: .9rem; }
+    .card-event .card-actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+    .btn-white { background: var(--white); color: var(--green-dark); border-radius: 20px; padding: .4rem 1rem; font-size: .82rem; font-weight: 600; border: none; cursor: pointer; transition: background .15s; }
+    .btn-white:hover { background: var(--gold-light); }
+    .btn-ghost-white { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,.5); border-radius: 20px; padding: .4rem 1rem; font-size: .82rem; font-weight: 600; cursor: pointer; transition: background .15s; }
+    .btn-ghost-white:hover { background: rgba(255,255,255,.15); }
+
+    /* ----- Standard card ----- */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      transition: box-shadow .2s;
+    }
+    .card:hover { box-shadow: 0 4px 18px rgba(46,125,50,.1); }
+    .card-tags { display: flex; gap: .4rem; flex-wrap: wrap; margin-bottom: .7rem; }
+    .tag-base {
+      font-size: .72rem; font-weight: 600; border-radius: 20px; padding: .18rem .7rem;
+      border: 1.5px solid;
+    }
+    .tag-green { background: var(--green-light); color: var(--green-dark); border-color: var(--green); }
+    .tag-blue { background: var(--blue-light); color: var(--blue); border-color: var(--blue); }
+    .tag-gold { background: var(--gold-light); color: #5a4000; border-color: var(--gold); }
+    .tag-grey { background: #F5F5F5; color: #555; border-color: #BDBDBD; }
+    .tag-red { background: var(--red-light); color: var(--red); border-color: var(--red); }
+    .card-date { font-size: .77rem; color: var(--text-light); margin-bottom: .3rem; }
+    .card h2 { font-size: 1.1rem; font-weight: 700; color: var(--text); margin-bottom: .5rem; line-height: 1.3; }
+    .card p { font-size: .88rem; color: var(--text-light); margin-bottom: .9rem; line-height: 1.55; }
+    .card p strong { color: var(--text); }
+    .card-footer { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+    .btn-green { background: var(--green); color: var(--white); border-radius: 20px; padding: .38rem .95rem; font-size: .8rem; font-weight: 600; border: none; cursor: pointer; transition: background .15s; display: inline-block; }
+    .btn-green:hover { background: var(--green-dark); }
+    .btn-outline { background: transparent; color: var(--green); border: 1.5px solid var(--green); border-radius: 20px; padding: .35rem .9rem; font-size: .8rem; font-weight: 600; cursor: pointer; transition: all .15s; display: inline-block; }
+    .btn-outline:hover { background: var(--green-light); }
+
+    /* ----- Info card (renovations, bulletins) ----- */
+    .card-info-left { border-left: 4px solid var(--gold); }
+    .card-info-left .card-icon { font-size: 1.6rem; margin-bottom: .5rem; }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar { display: flex; flex-direction: column; gap: 1.2rem; }
+
+    .widget {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .widget-header {
+      background: var(--green);
+      color: var(--white);
+      padding: .7rem 1rem;
+      font-weight: 700;
+      font-size: .88rem;
+      display: flex; align-items: center; gap: .4rem;
+    }
+    .widget-body { padding: .9rem 1rem; }
+
+    /* Calendar widget */
+    .cal-month { text-align: center; margin-bottom: .7rem; }
+    .cal-month strong { color: var(--green-dark); font-size: .9rem; }
+    .cal-event {
+      display: flex;
+      gap: .8rem;
+      align-items: flex-start;
+      padding: .55rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .cal-event:last-child { border-bottom: none; }
+    .cal-day {
+      min-width: 40px; height: 40px;
+      background: var(--green-light);
+      border-radius: 8px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-weight: 800; font-size: .95rem; color: var(--green-dark);
+      flex-shrink: 0;
+    }
+    .cal-day.alert-day { background: var(--red-light); color: var(--red); }
+    .cal-day.gold-day { background: var(--gold-light); color: #5a4000; }
+    .cal-day span { font-size: .58rem; font-weight: 600; text-transform: uppercase; line-height: 1; }
+    .cal-info strong { display: block; font-size: .82rem; color: var(--text); }
+    .cal-info small { font-size: .74rem; color: var(--text-light); }
+
+    /* Contact widget */
+    .contact-item { display: flex; gap: .6rem; align-items: flex-start; padding: .4rem 0; font-size: .82rem; }
+    .contact-item .icon { font-size: 1rem; flex-shrink: 0; margin-top: .1rem; }
+    .contact-item a { color: var(--green); font-weight: 500; }
+    .btn-wa { display: block; background: #25D366; color: var(--white); text-align: center; border-radius: 8px; padding: .55rem; font-weight: 600; font-size: .85rem; margin-top: .7rem; }
+    .btn-wa:hover { background: #1dab53; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--green-dark);
+      color: rgba(255,255,255,.8);
+      text-align: center;
+      padding: 1.5rem 1.2rem;
+      font-size: .8rem;
+      margin-top: 2rem;
+    }
+    footer a { color: var(--gold); }
+    footer strong { color: var(--white); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .main-wrap { grid-template-columns: 1fr; }
+      .nav-pill { display: none !important; }
+      nav {
+        display: none !important; flex-direction: row !important; flex-wrap: wrap !important;
+        position: absolute !important; top: 64px !important; left: 0 !important; right: 0 !important;
+        background: linear-gradient(160deg,#061535,#0B2060) !important;
+        padding: .5rem .6rem !important; z-index: 99 !important; gap: 3px !important;
+        align-items: unset !important;
+      }
+      nav.open { display: flex !important; }
+      nav a {
+        color: rgba(255,255,255,0.82) !important; text-shadow: none !important;
+        padding: .45rem .6rem !important; border-radius: 8px !important; font-size: .80rem !important;
+        background: rgba(255,255,255,0.05) !important; border: 1px solid rgba(255,255,255,0.08) !important;
+        width: calc(50% - 3px) !important; text-align: center !important;
+        box-sizing: border-box !important; white-space: normal !important;
+      }
+      nav a:hover, nav a.active {
+        color: #C8A951 !important; background: rgba(200,169,81,0.10) !important;
+        border-color: rgba(200,169,81,0.25) !important; text-shadow: none !important;
+      }
+      nav .btn-inscrire { width: 100% !important; margin: 3px 0 0 !important; text-align: center !important; }
+      .hamburger { display: block !important; }
+      .hero h1 { font-size: 1.5rem; }
+    }
+      /* Archives */
+    .blm-archives{margin-top:1.5rem;border:1px solid rgba(11,31,75,.15);border-radius:1rem;background:#fff;box-shadow:0 2px 10px rgba(11,31,75,.06);}
+    .blm-archives summary{position:relative;cursor:pointer;list-style:none;padding:1.1rem 1.4rem;display:flex;flex-direction:column;gap:.2rem;border-left:4px solid #C8A951;border-radius:1rem;}
+    .blm-archives summary::-webkit-details-marker{display:none}
+    .blm-archives summary::after{content:"▾";position:absolute;right:1.4rem;top:1.3rem;color:#C8A951;font-size:1.2rem;}
+    .blm-archives[open] summary{border-bottom:1px solid rgba(11,31,75,.1);border-radius:1rem 1rem 0 0;}
+    .blm-archives .arch-title{font-family:"Playfair Display",serif;font-size:1.15rem;font-weight:700;color:#0B1F4B;}
+    .blm-archives .arch-sub{font-size:.85rem;color:#6b7280;}
+    .blm-archives .arch-list{padding:1.2rem;display:flex;flex-direction:column;gap:1.5rem;opacity:.92;}
+
+    /* Calendrier & EDT */
+    .cal-dates{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin:.4rem 0 .4rem}
+    .cal-dates div{background:#faf7f0;border-left:3px solid #C8A951;border-radius:6px;padding:.45rem .7rem;font-size:.85rem;line-height:1.35}
+    .cal-dates b{display:block;color:#0B1F4B}
+    .cal-dates span{color:#555}
+    .edt-grid{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0 .3rem}
+    .edt-btn{display:inline-block;padding:.4rem .85rem;border-radius:20px;border:1.5px solid #0B1F4B;color:#0B1F4B;font-weight:600;font-size:.82rem;text-decoration:none;transition:.2s}
+    .edt-btn:hover{background:#0B1F4B;color:#fff}
+    @media(max-width:600px){.cal-dates{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo-block">
+      <div class="logo-circle">BL</div>
+      <div class="logo-text">
+        <strong>Bela Lekkol Montessori</strong>
+        <span>Kipé, Conakry — Guinée</span>
+      </div>
+    </a>
+    <button class="hamburger" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menu">☰</button>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À Propos</a>
+      <a href="programs.html">Programmes</a>
+      <a href="cfp.html">CFP</a>
+      <a href="innovation.html">Innovation</a>
+      <a href="life.html">Vie scolaire</a>
+      <a href="actualites.html" class="active">Actualités</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn-inscrire">S'inscrire →</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== BREADCRUMB ===== -->
+<div class="breadcrumb">
+  <div class="breadcrumb-inner">
+    <a href="index.html">Accueil</a><span>›</span>Actualités
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="hero-meta">Novembre 2026 · Premier trimestre</div>
+  <h1>Actualités &amp; Vie Scolaire</h1>
+  <p>Résultats d'examens, cours de vacances, inscriptions — tout ce que les familles de Bela Lekkol doivent savoir.</p>
+  <div class="hero-badges">
+    <span class="hero-badge gold-badge">📚 Nouveaux manuels BLM</span>
+    <span class="hero-badge gold-badge">🏆 CEE 2026 : 85,5% de réussite</span>
+    <span class="hero-badge gold-badge">🎓 BEPC 2026 : 35/41 admis</span>
+    <span class="hero-badge">🗓️ Calendrier des évaluations</span>
+    <span class="hero-badge">✈️ Inscriptions exceptionnelles : familles de l'étranger</span>
+  </div>
+</div>
+
+<!-- ===== FILTERS ===== -->
+<div class="filters-bar">
+  <div class="filters-inner">
+    <button class="filter-btn active">Toutes</button>
+    <button class="filter-btn">Examens</button>
+    <button class="filter-btn">Inscriptions</button>
+    <button class="filter-btn">Vie scolaire</button>
+    <button class="filter-btn">Événements</button>
+    <button class="filter-btn">Club IA</button>
+  </div>
+</div>
+
+<!-- ===== MAIN ===== -->
+<div class="main-wrap">
+
+  <!-- ===== ARTICLES ===== -->
+  <div class="articles">
+
+    <!-- ======================================
+         NOVEMBRE 2026 — MANUELS ET FASCICULES BLM
+    ======================================= -->
+    <div class="card card-info-left">
+      <div class="card-icon">📚</div>
+      <div class="card-tags">
+        <span class="tag-base tag-green">Innovation pédagogique</span>
+        <span class="tag-base tag-blue">Primaire · Collège · Lycée</span>
+        <span class="tag-base tag-grey">Novembre 2026</span>
+      </div>
+      <div class="card-date">Novembre 2026</div>
+      <h2>Des manuels et des fascicules conçus à Bela Lekkol, du CP à la Terminale, et qui valorisent la Guinée</h2>
+      <p>Cette année, l'école franchit une étape importante : <strong>les élèves du CP au CM2 apprennent avec des manuels de français écrits à Bela Lekkol</strong>. « J'apprends à lire » pour le CP, puis « Mes Lectures » du CE1 au CM2 : des textes ancrés dans la vie guinéenne, fidèles au programme français.</p>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem;margin:1rem 0 1.2rem">
+        <img src="/manuels/manuel_cp.jpg" alt="Manuel CP" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/manuel_ce1.jpg" alt="Manuel CE1" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/manuel_ce2.jpg" alt="Manuel CE2" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/manuel_cm1.jpg" alt="Manuel CM1" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/manuel_cm2.jpg" alt="Manuel CM2" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+      </div>
+      <p>Au collège et au lycée, chaque matière reçoit pour chaque trimestre <strong>trois fascicules qui se répondent</strong> : le classeur du professeur, le cours de l'élève et le fascicule d'évaluations avec ses corrigés. Les élèves révisent exactement ce qui a été enseigné, et les QR codes des fiches les mènent vers des vidéos pour revoir une notion à la maison.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1rem 0 1.2rem;max-width:420px">
+        <img src="/manuels/fascicule_professeur.jpg" alt="Fascicule professeur, Mathématiques 10e" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/fascicule_eleve.jpg" alt="Fascicule élève, Mathématiques 10e" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+        <img src="/manuels/fascicule_evaluations.jpg" alt="Fascicule d'évaluations, Mathématiques 10e" style="width:100%;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.15)" loading="lazy">
+      </div>
+      <p>Un travail de fond, mené avec nos enseignants, pour que chaque enfant progresse avec des supports clairs, cohérents et pensés pour lui.</p>
+      <div class="card-footer">
+        <a href="innovation.html#manuels" class="btn-green">Découvrir nos manuels</a>
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20en%20savoir%20plus%20sur%20les%20manuels%20de%20Bela%20Lekkol." class="btn-outline">📲 Nous écrire</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         CALENDRIER DES ÉVALUATIONS & EMPLOIS DU TEMPS 2026-2027
+    ======================================= -->
+    <div class="card card-info-left" id="calendrier">
+      <div class="card-icon">🗓️</div>
+      <div class="card-tags">
+        <span class="tag-base tag-blue">Pour les élèves et les parents</span>
+        <span class="tag-base tag-grey">Toutes les classes</span>
+        <span class="tag-base tag-grey">Année 2026-2027</span>
+      </div>
+      <div class="card-date">Année scolaire 2026-2027</div>
+      <h2>Calendrier des évaluations 2026-2027 et emplois du temps du collège et du lycée</h2>
+      <p>Pour que chaque élève s'organise et que chaque famille suive le travail de son enfant, Bela Lekkol publie son <strong>calendrier commun des évaluations</strong>, construit selon les progressions officielles de l'INRAP. Les évaluations mensuelles ont lieu pendant la séance habituelle : <strong>une heure d'évaluation, puis la leçon continue</strong>. Aucune leçon n'est supprimée.</p>
+      <a href="/documents/calendrier_evaluations_2026-2027.jpg" target="_blank" rel="noopener"><img src="/documents/calendrier_evaluations_2026-2027.jpg" alt="Calendrier standard des évaluations, année scolaire 2026-2027, Bela Lekkol Montessori" loading="lazy" style="width:100%;border-radius:10px;box-shadow:0 6px 18px rgba(11,31,75,.15);margin:.6rem 0 1rem;display:block"></a>
+      <div class="cal-dates">
+        <div><b>21 – 24 déc. 2026</b><span>Composition du 1<sup>er</sup> trimestre</span></div>
+        <div><b>11 – 16 janv. 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>22 – 27 févr. 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>22 – 27 mars 2027</b><span>Composition du 2<sup>e</sup> trimestre</span></div>
+        <div><b>19 – 24 avril 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>10 – 15 mai 2027</b><span>Évaluation mensuelle</span></div>
+        <div><b>17 – 21 mai 2027</b><span>Examens blancs (classes d'examen)</span></div>
+        <div><b>1<sup>er</sup> – 4 juin 2027</b><span>Composition du 3<sup>e</sup> trimestre</span></div>
+      </div>
+      <p style="margin-top:1rem"><strong>Emplois du temps du collège et du lycée</strong> : choisissez la classe de votre enfant.</p>
+      <div class="edt-grid">
+          <a href="/documents/edt/EDT_7e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">7e</a>
+          <a href="/documents/edt/EDT_8e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">8e</a>
+          <a href="/documents/edt/EDT_9e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">9e</a>
+          <a href="/documents/edt/EDT_10e_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">10e</a>
+          <a href="/documents/edt/EDT_11e-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">11e SL</a>
+          <a href="/documents/edt/EDT_11e-SM_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">11e SM</a>
+          <a href="/documents/edt/EDT_12e-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">12e SL</a>
+          <a href="/documents/edt/EDT_12e-SM-SE_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">12e SM/SE</a>
+          <a href="/documents/edt/EDT_Terminale-SL_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">Terminale SL</a>
+          <a href="/documents/edt/EDT_Terminale-SM-SE_2026-2027.jpg" target="_blank" rel="noopener" class="edt-btn">Terminale SM/SE</a>
+      </div>
+      <div class="card-footer">
+        <a href="/documents/Calendrier_evaluations_2026-2027.pdf" target="_blank" rel="noopener" class="btn-green">📥 Télécharger le calendrier (PDF)</a>
+        <a href="/documents/Emplois_du_temps_2026-2027_college_lycee.pdf" target="_blank" rel="noopener" class="btn-outline">📥 Tous les emplois du temps (PDF)</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         🏆 RÉSULTATS CEE 2026
+    ======================================= -->
+    <div class="card-event">
+      <span class="tag">🏆 Résultats Officiels · Juillet 2026</span>
+      <div class="date-pill">📅 Juillet 2026 — Session officielle</div>
+      <h2>CEE 2026 : 85,5 % de réussite — Félicitations à nos élèves !</h2>
+      <p>Bela Lekkol Montessori est fier d'annoncer un taux de réussite de <strong>85,5 %</strong> au Certificat d'Études Élémentaires (CEE) pour la session 2026. Ce résultat exceptionnel témoigne de la qualité de l'encadrement pédagogique et de l'engagement de nos élèves et de leurs familles.</p>
+      <p>Toutes nos félicitations aux lauréats et un grand merci à l'équipe enseignante du Primaire pour leur dévouement tout au long de l'année.</p>
+      <div class="card-actions">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20f%C3%A9licite%20Bela%20Lekkol%20pour%20les%20r%C3%A9sultats%20du%20CEE%202026%20!" class="btn-white">📲 Nous féliciter</a>
+        <a href="admissions.html" class="btn-ghost-white">Inscrire mon enfant →</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         🎓 RÉSULTATS BREVET 2026
+    ======================================= -->
+    <div class="card" style="border-left: 4px solid var(--green); background: var(--green-light);">
+      <div class="card-icon" style="font-size:1.8rem; margin-bottom:.5rem;">🎓</div>
+      <div class="card-tags">
+        <span class="tag-base tag-green">Résultats Officiels</span>
+        <span class="tag-base tag-grey">Collège · 10ème</span>
+        <span class="tag-base tag-grey">Brevet 2026</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026</div>
+      <h2>BEPC-EG 2026 : 35 élèves admis sur 41 — 85,35 % de réussite !</h2>
+      <p>Nos élèves de <strong>10ème année</strong> ont brillé au Brevet des collèges (BEPC-EG 2026) : <strong>35 candidats admis sur 41</strong>, soit <strong>85,35 %</strong> de réussite. Résultats officiels — IRE Conakry, sur 26 416 candidats au total.</p>
+      <div style="display:flex; gap:1rem; margin:.75rem 0; flex-wrap:wrap;">
+        <div style="background:#E8F5E9; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#1B5E20;">15</div>
+          <div style="font-size:.75rem; color:#388E3C; font-weight:500;">Mention Assez Bien</div>
+        </div>
+        <div style="background:#FFF8E1; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#795548;">20</div>
+          <div style="font-size:.75rem; color:#8D6E63; font-weight:500;">Admis sans mention</div>
+        </div>
+        <div style="background:#E3F2FD; border-radius:8px; padding:.6rem 1rem; text-align:center; flex:1; min-width:120px;">
+          <div style="font-size:1.6rem; font-weight:700; color:#1565C0;">35</div>
+          <div style="font-size:.75rem; color:#1976D2; font-weight:500;">Total admis</div>
+        </div>
+      </div>
+      <details open style="margin:.75rem 0;">
+        <summary style="cursor:pointer; font-weight:600; color:var(--green-dark); padding:.5rem 0; font-size:.9rem;">📋 Voir la liste des 35 admis (résultats officiels)</summary>
+        <div style="overflow-x:auto; margin-top:.75rem;">
+          <table style="width:100%; border-collapse:collapse; font-size:.78rem;">
+            <thead>
+              <tr style="background:#1B5E20; color:#fff;">
+                <th style="padding:.4rem .6rem; text-align:left;">Rang IRE</th>
+                <th style="padding:.4rem .6rem; text-align:left;">Nom et Prénoms</th>
+                <th style="padding:.4rem .6rem; text-align:left;">Mention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">325</td><td>MARIAMA DIOULDE SOUARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">773</td><td>MAMADOU MALAL DIALLO</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">1 786</td><td>BAILA THIAM</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">1 826</td><td>THIERNO MAMADOU BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">2 190</td><td>MANTY OULARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">2 190</td><td>ABDOULAYE NABE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">4 663</td><td>IMRANE HASSANE MOUMOUNI</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">5 449</td><td>FATOUMATA LAILA CAMARA</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">6 220</td><td>SALEMATOU LAMARANA BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">6 220</td><td>MARIAMA KINDY BARRY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">7 113</td><td>KADIATOU SOUMAH</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">7 113</td><td>HADJA SITAN OULARE</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">8 021</td><td>MARIAME CAMILLE IV FOFANA</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">9 046</td><td>LALA AICHA DIABY</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">9 046</td><td>FATOUMATA BINTA DIALLO</td><td style="color:#1B5E20; font-weight:600;">Assez Bien</td></tr>
+              <tr><td style="padding:.35rem .6rem;">9 967</td><td>SARATA MOHAMED DIANE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">10 020</td><td>AISSATOU TOKO BAH</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">10 604</td><td>ABDOURAHMANE CONDE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">11 266</td><td>RAMATOULAYE BARRY</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">13 530</td><td>SALOU TOURE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">14 275</td><td>DENISSE AIMEE BARRY</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 583</td><td>SALOU CISSE</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">15 683</td><td>MOHAMED CISSE</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 895</td><td>MAIMOUNA BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">15 895</td><td>OUSMANE SOW</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">15 895</td><td>MARIAMA DIOULDE DIALLO</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">16 809</td><td>ABDOUL KARIM CISSE</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">19 038</td><td>ABOUBACAR KOUROUMA</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">21 713</td><td>ROUGUIATOU DIALLO</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">23 023</td><td>ABDOULAYE DIALLO</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">23 805</td><td>SALEMATOU BANGOURA</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">23 923</td><td>ABDOURAHAMANE BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">24 998</td><td>MAMADOU CELLOU DIALLO</td><td>Admis</td></tr>
+              <tr><td style="padding:.35rem .6rem;">25 461</td><td>AMADOU LAMARANA BARRY</td><td>Admis</td></tr>
+              <tr style="background:#f1f8e9;"><td style="padding:.35rem .6rem;">26 142</td><td>ABDOULAYE CONDE</td><td>Admis</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.72rem; color:#888; margin-top:.5rem;">Source : Résultats BEPC-EG-2026 officiels — IRE Conakry</p>
+        </div>
+      </details>
+      <div class="card-footer">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20inscrire%20mon%20enfant%20en%20vue%20du%20brevet." class="btn-green">📲 Inscrire mon enfant</a>
+        <a href="programs.html" class="btn-outline">Voir nos programmes Collège</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         📋 INSCRIPTIONS EXCEPTIONNELLES — FAMILLES ARRIVANT DE L'ÉTRANGER
+    ======================================= -->
+    <div class="card-event" style="background: linear-gradient(135deg,#0B2060,#1a3a8f);">
+      <span class="tag">📋 Inscriptions 2026-2027</span>
+      <div class="date-pill">✈️ Familles arrivant de l'étranger</div>
+      <h2>Vous rentrez en Guinée en cours d'année ? Une inscription exceptionnelle reste possible</h2>
+      <p>La période normale d'inscription pour l'année <strong>2026-2027</strong> est terminée. Pour les familles qui <strong>arrivent de l'étranger</strong> — retour au pays, mutation, installation à Conakry — l'inscription reste <strong>exceptionnellement ouverte</strong>, sur présentation du dossier et des circonstances du retard d'inscription. Chaque demande est étudiée par la direction.</p>
+      <p>✅ Tests d'admission <strong>gratuits</strong> · ✅ Frais de dossier <strong>gratuits</strong> · ✅ Paiements en <strong>3 ou 4 tranches</strong><br>🎁 Inscription <strong>gratuite</strong> si vous parrainez un autre élève.</p>
+      <div class="card-actions">
+        <a href="contact.html" class="btn-white">📋 Présenter mon dossier</a>
+        <a href="admissions.html#tarifs" class="btn-ghost-white">Voir les tarifs →</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         🏅 COMPARATIF ÉCOLES PRIVÉES CONAKRY
+    ======================================= -->
+    <div class="card">
+      <div class="card-tags">
+        <span class="tag-base tag-gold">Qualité &amp; Tarifs</span>
+        <span class="tag-base tag-green">Pédagogie Montessori</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026</div>
+      <h2>Pourquoi choisir Bela Lekkol ? Qualité, pédagogie et tarifs comparés aux autres écoles privées de Conakry</h2>
+      <p>À Conakry, de nombreuses familles cherchent une école privée de qualité sans sacrifier leur budget. Bela Lekkol Montessori offre un positionnement unique : <strong>un niveau d'excellence franco-guinéen, une pédagogie Montessori éprouvée, et des tarifs accessibles</strong>.</p>
+
+      <div style="overflow-x:auto; margin: .9rem 0;">
+        <table style="width:100%; border-collapse:collapse; font-size:.82rem;">
+          <thead>
+            <tr style="background:var(--green); color:var(--white);">
+              <th style="padding:.5rem .7rem; text-align:left;">Critère</th>
+              <th style="padding:.5rem .7rem; text-align:center;">Autres écoles privées</th>
+              <th style="padding:.5rem .7rem; text-align:center; background:var(--gold); color:#212121;">✅ Bela Lekkol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Pédagogie Montessori</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Rarement</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Certifiée</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Club IA &amp; Numérique</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Non disponible</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Unique à Conakry</td>
+            </tr>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Résultats examens 2026</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">Variable</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">85% CEE · 85% Brevet</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Tarifs annuels</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">9 000 000 – 30 000 000 GNF</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">Dès 5 450 000 GNF</td>
+            </tr>
+            <tr style="background:#f9f9f9;">
+              <td style="padding:.45rem .7rem; font-weight:600;">Suivi personnalisé</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">Partiel</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Systématique</td>
+            </tr>
+            <tr>
+              <td style="padding:.45rem .7rem; font-weight:600;">Réseau Institut Français</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:#888;">❌ Non</td>
+              <td style="padding:.45rem .7rem; text-align:center; color:var(--green-dark); font-weight:700;">✅ Partenaire</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.83rem; color:var(--text-light); font-style:italic;">L'excellence pédagogique ne devrait pas être réservée à quelques-uns. À Bela Lekkol, elle est accessible à toutes les familles de Conakry.</p>
+      <div class="card-footer">
+        <a href="admissions.html" class="btn-green">S'inscrire pour 2026-2027</a>
+        <a href="admissions.html#tarifs" class="btn-outline">Comparer les tarifs</a>
+      </div>
+    </div>
+
+    <!-- ======================================
+         👩‍🏫 RECRUTEMENT PROFESSEURS 2027-2028
+    ======================================= -->
+    <div class="card card-info-left" style="border-left-color: var(--blue);">
+      <div class="card-icon">👩‍🏫</div>
+      <div class="card-tags">
+        <span class="tag-base tag-blue">Recrutement</span>
+        <span class="tag-base tag-grey">Année 2027-2028</span>
+        <span class="tag-base tag-grey">Juillet 2026</span>
+      </div>
+      <div class="card-date">Juillet 2026 · Offre d'emploi</div>
+      <h2>Bela Lekkol Montessori recrute des professeurs pour 2027-2028</h2>
+      <p>Dans le cadre de son développement et de son engagement constant pour l'<strong>amélioration de la qualité de l'enseignement</strong>, Bela Lekkol Montessori ouvre ses recrutements pour l'année scolaire <strong>2027-2028</strong>.</p>
+      <p>Nous recherchons des enseignants <strong>passionnés, rigoureux et bienveillants</strong>, partageant les valeurs de la pédagogie Montessori et prêts à s'investir dans un projet éducatif exigeant et innovant.</p>
+      <p>📩 <strong>Envoyez votre CV et une lettre de motivation</strong> à :<br>
+      <a href="mailto:belalekkol.montessori@gmail.com" style="color:var(--blue); font-weight:700;">belalekkol.montessori@gmail.com</a></p>
+      <div class="card-footer">
+        <a href="mailto:belalekkol.montessori@gmail.com?subject=Candidature%20enseignant%20BLM%202027-2028" class="btn-green">📩 Envoyer ma candidature</a>
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20souhaite%20postuler%20comme%20enseignant%20à%20Bela%20Lekkol%20pour%202027-2028." class="btn-outline">📲 Contacter par WhatsApp</a>
+      </div>
+    </div>
+    <!-- ===== ARCHIVES ===== -->
+    <details class="blm-archives">
+      <summary>
+        <span class="arch-title">🗂️ Archives — Été 2026</span>
+        <span class="arch-sub">Cours de vacances juillet-août 2026 · cliquer pour afficher</span>
+      </summary>
+      <div class="arch-list">
+    <!-- ======================================
+         ☀️ COURS DE VACANCES
+    ======================================= -->
+    <div class="card card-info-left">
+      <div class="card-icon">☀️</div>
+      <div class="card-tags">
+        <span class="tag-base tag-gold">Cours de vacances</span>
+        <span class="tag-base tag-grey">Juillet – Août 2026</span>
+        <span class="tag-base tag-grey">Tous niveaux</span>
+      </div>
+      <div class="card-date">Juillet – Août 2026 · En cours</div>
+      <h2>Cours de vacances 2026 — Rattrapages, renforcement &amp; préparation à la rentrée</h2>
+      <p>Bela Lekkol Montessori propose des <strong>cours de vacances intensifs</strong> tout au long des mois de juillet et août 2026. Ces cours s'adressent aux élèves souhaitant <strong>combler des lacunes</strong>, <strong>se préparer à passer dans la classe supérieure</strong>, ou tout simplement <strong>aborder la rentrée 2026-2027 avec confiance</strong>.</p>
+      <p>📚 Matières disponibles : Français, Mathématiques, Sciences, Anglais, Arabe. Groupes de niveau réduits pour un suivi optimal.</p>
+      <div class="card-footer">
+        <a href="https://wa.me/224626313180?text=Bonjour,%20je%20voudrais%20inscrire%20mon%20enfant%20aux%20cours%20de%20vacances." class="btn-green">📲 S'inscrire aux cours de vacances</a>
+      </div>
+    </div>
+
+      </div>
+    </details>
+  </div><!-- /articles -->
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+
+    <!-- Calendrier des évaluations -->
+    <div class="widget">
+      <div class="widget-header">📅 Prochaines évaluations</div>
+      <div class="widget-body">
+        <div class="cal-month"><strong>Année scolaire 2026-2027</strong></div>
+
+        <div class="cal-event">
+          <div class="cal-day gold-day">
+            21<span>déc.</span>
+          </div>
+          <div class="cal-info">
+            <strong>Composition du 1<sup>er</sup> trimestre</strong>
+            <small>21 – 24 décembre · toutes les classes</small>
+          </div>
+        </div>
+
+        <div class="cal-event">
+          <div class="cal-day">
+            11<span>janv.</span>
+          </div>
+          <div class="cal-info">
+            <strong>Évaluation mensuelle</strong>
+            <small>11 – 16 janvier 2027</small>
+          </div>
+        </div>
+
+        <div class="cal-event">
+          <div class="cal-day">
+            22<span>févr.</span>
+          </div>
+          <div class="cal-info">
+            <strong>Évaluation mensuelle</strong>
+            <small>22 – 27 février 2027</small>
+          </div>
+        </div>
+
+        <div class="cal-event">
+          <div class="cal-day gold-day">
+            22<span>mars</span>
+          </div>
+          <div class="cal-info">
+            <strong>Composition du 2<sup>e</sup> trimestre</strong>
+            <small>22 – 27 mars 2027</small>
+          </div>
+        </div>
+
+        <a href="#calendrier" class="btn-green" style="display:block;text-align:center;padding:.55rem;margin-top:.6rem;">Voir tout le calendrier →</a>
+      </div>
+    </div>
+
+    <!-- Contact widget -->
+    <div class="widget">
+      <div class="widget-header">📞 Nous contacter</div>
+      <div class="widget-body">
+        <div class="contact-item">
+          <span class="icon">📲</span>
+          <div><strong>WhatsApp</strong><br><a href="https://wa.me/224626313180">+224 626 31 31 80</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📞</span>
+          <div><strong>Téléphone</strong><br>623 23 18 07</div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">✉️</span>
+          <div><strong>Email</strong><br><a href="mailto:belalekkol.montessori@gmail.com">belalekkol.montessori@gmail.com</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <div>Kipé T2, 100m Prima Center, Conakry<br><small>Lun–Ven 7h30–17h · Sam 8h–12h</small></div>
+        </div>
+        <a href="https://wa.me/224626313180?text=Bonjour,%20j%27aimerais%20des%20informations%20sur%20Bela%20Lekkol." class="btn-wa">💬 Écrire sur WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- Inscriptions CTA -->
+    <div class="widget" style="border-color:var(--green); border-width:2px;">
+      <div class="widget-header" style="background:var(--gold); color:#212121;">📋 Inscriptions 2026–2027</div>
+      <div class="widget-body" style="text-align:center;">
+        <p style="font-size:.85rem; margin-bottom:.7rem; color:var(--text-light);">Familles arrivant de l'étranger : inscription <strong>exceptionnelle</strong> possible sur présentation du dossier et des circonstances du retard.</p>
+        <a href="contact.html" class="btn-green" style="display:block; text-align:center; padding:.6rem;">Présenter mon dossier →</a>
+      </div>
+    </div>
+
+  </aside>
+
+</div><!-- /main-wrap -->
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p><strong>Bela Lekkol Montessori</strong> — L'école française de Guinée</p>
+  <p style="margin-top:.4rem;"><a href="index.html">blmlecolefrancaise.com</a> · Kipé T2, Conakry · +224 626 31 31 80</p>
+</footer>
+
+<script>
+  // ── FILTER BUTTONS ──────────────────────────────────────────
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // ── HEADER SCROLL — glassmorphism mode clair ─────────────────
+  const hdr = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // ── TUBELIGHT PILL — effet 21st.dev ──────────────────────────
+  function initPill() {
+    const nav = document.querySelector('nav');
+    if (!nav || window.innerWidth <= 768) return;
+
+    let pill = nav.querySelector('.nav-pill');
+    if (!pill) {
+      pill = document.createElement('span');
+      pill.className = 'nav-pill';
+      nav.appendChild(pill);
+    }
+
+    const links = [...nav.querySelectorAll('a')]
+      .filter(a => !a.classList.contains('btn-inscrire'));
+
+    const activeLink = links.find(a => a.classList.contains('active')) || null;
+
+    function moveTo(el) {
+      const navRect = nav.getBoundingClientRect();
+      const elRect  = el.getBoundingClientRect();
+      pill.style.left    = (elRect.left - navRect.left) + 'px';
+      pill.style.width   = elRect.width + 'px';
+      pill.style.opacity = '1';
+    }
+
+    if (activeLink) {
+      pill.style.transition = 'none';
+      moveTo(activeLink);
+      requestAnimationFrame(() => { pill.style.transition = ''; });
+    } else {
+      pill.style.opacity = '0';
+    }
+
+    links.forEach(link => {
+      link.addEventListener('mouseenter', () => moveTo(link));
+      link.addEventListener('mouseleave', () => {
+        if (activeLink) moveTo(activeLink);
+        else pill.style.opacity = '0';
+      });
+    });
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    requestAnimationFrame(initPill);
+    window.addEventListener('resize', initPill, { passive: true });
+  });
+
+  // ── HAMBURGER MENU ─────────────────────────────────────────
+  const hamburger = document.querySelector('.hamburger');
+  const navEl = document.querySelector('nav');
+  if (hamburger && navEl) {
+    hamburger.addEventListener('click', () => {
+      const open = navEl.classList.toggle('open');
+      hamburger.textContent = open ? '✕' : '☰';
+    });
+    navEl.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navEl.classList.remove('open');
+        hamburger.textContent = '☰';
+      });
+    });
+    document.addEventListener('click', e => {
+      if (navEl.classList.contains('open') &&
+          !navEl.contains(e.target) &&
+          e.target !== hamburger) {
+        navEl.classList.remove('open');
+        hamburger.textContent = '☰';
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
